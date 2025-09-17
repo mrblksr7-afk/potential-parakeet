@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق كليكر لسحب الطلبات</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>تطبيق كليكر لسحب الطلبات</h1>
+        <label for="accepted-distance">المسافة المسجلة (كيلو متر): </label>
+        <input type="number" id="accepted-distance" placeholder="أدخل المسافة المسجلة بالكيلو متر" step="0.01">
+        
+        <label for="actual-distance">المسافة الفعلية (كيلو متر): </label>
+        <input type="number" id="actual-distance" placeholder="أدخل المسافة الفعلية بالكيلو متر" step="0.01">
+        
+        <p id="status-message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
